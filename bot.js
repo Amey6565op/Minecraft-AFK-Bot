@@ -31,7 +31,7 @@ function createBot() {
 
   bot.on('end', () => {
     console.log('Disconnected. Reconnecting in 10s...');
-    setTimeout(createBot, 10000);
+    setTimeout(createBot, 30000);
   });
 }
 
